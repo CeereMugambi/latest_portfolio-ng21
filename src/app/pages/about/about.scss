@@ -65,7 +65,7 @@
   padding: 0.35rem 0.9rem;
   font-size: 0.8rem;
   border-radius: 999px;
-  color: #6b5560;
+  color: var(--pink);
   border: 1px solid var(--glass-border);
   background: rgba(158, 129, 137, 0.12);
 }
@@ -152,3 +152,5 @@
   .photo { width: 170px; height: 200px; }
   .skills, .two-col { grid-template-columns: 1fr; }
 }
+
+.skills > :last-child:nth-child(odd) { grid-column: 1 / -1; }

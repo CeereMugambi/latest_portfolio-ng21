@@ -13,12 +13,12 @@ export class Home implements AfterViewInit, OnDestroy {
   private typed?: Typed;
 
   stats = [
-    { value: '5+', label: 'Years building' },
-    { value: '20+', label: 'Projects shipped' },
-    { value: '∞', label: 'Curiosity' },
-  ];
+  { value: '~80%', label: 'Fewer security findings' },
+  { value: '2', label: 'Scrum certifications' },
+  { value: '2021', label: 'In enterprise banking since' },
+];
 
-  tech = ['Angular', 'React', 'TypeScript', 'Node.js', 'MongoDB', 'Docker', 'Kubernetes', 'Azure', 'Jest', 'Figma', 'Agentic AI'];
+  tech = ['Angular', 'TypeScript', 'React', 'Python', 'Docker', 'Kubernetes', 'Azure DevOps', 'GitHub Actions', 'Google Cloud', 'Checkmarx', 'Terraform', 'Grafana'];
 
   @HostListener('mousemove', ['$event'])
   onMove(e: MouseEvent) {
@@ -29,7 +29,7 @@ export class Home implements AfterViewInit, OnDestroy {
 
   ngAfterViewInit() {
     this.typed = new Typed(this.typedEl.nativeElement, {
-      strings: ['Full-Stack Developer', 'Angular & React Engineer', 'Agentic Coding Enthusiast', 'Future Financial Engineer'],
+      strings: ['Software Engineer', 'Aspiring Solution Architect', 'PSM I · PSPO I Certified', 'Security & CI/CD Advocate'],
       typeSpeed: 55,
       backSpeed: 30,
       backDelay: 1400,
