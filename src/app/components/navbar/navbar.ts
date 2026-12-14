@@ -12,6 +12,7 @@ export class Navbar implements AfterViewInit, OnDestroy {
   open = signal(false);
   scrolled = signal(false);
   active = signal('home');
+  theme = inject(Theme);
 
   links = [
     { label: 'Home', id: 'home' },

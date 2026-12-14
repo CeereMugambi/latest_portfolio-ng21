@@ -70,7 +70,7 @@ html, body { min-height: 100%; }
 
 body {
   margin: 0;
-  font-family: 'Poppins', system-ui, sans-serif;
+  font-family: 'Poppins', Roboto, 'Helvetica Neue', sans-serif;
   color: var(--text);
   background: var(--bg);
 }
@@ -84,7 +84,7 @@ body::before {
   background: var(--bg-glow);
 }
 
-/* twinkling stars */
+/* sparkle dots */
 body::after {
   content: '';
   position: fixed;
@@ -99,11 +99,6 @@ body::after {
   background-size: 200px 200px;
   opacity: var(--star-op);
   animation: twinkle 5s ease-in-out infinite alternate;
-}
-
-@keyframes twinkle {
-  from { opacity: 0.25; }
-  to { opacity: 0.7; }
 }
 
 .glass {
