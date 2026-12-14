@@ -7,23 +7,27 @@ import { Flip } from '../../directives/flip';
   templateUrl: './about.html',
   styleUrl: './about.scss',
 })
-export class About {
+  export class About {
   skillGroups = [
     {
-      title: 'Frontend',
-      items: ['React', 'Angular', 'TypeScript', 'JavaScript', 'HTML5', 'CSS3 / SCSS', 'Tailwind CSS', 'Bootstrap', 'Figma'],
+      title: 'Architecture & Governance',
+      items: ['RFC solution design', 'Impact analysis', 'Architectural trade-offs', 'API contract alignment', 'Monorepo strategy', 'Technical documentation'],
     },
     {
-      title: 'Backend & Data',
-      items: ['Node.js', 'Express', 'MongoDB', 'REST API Integration', 'SOA & Integration', 'Python'], // confirm Node.js, Express, MongoDB
+      title: 'Agile & Leadership',
+      items: ['Scrum Master (PSM I)', 'Product Owner (PSPO I)', 'Backlog refinement', 'Stakeholder prioritization', 'Mentoring'],
     },
     {
-      title: 'DevOps & Cloud',
-      items: ['CI/CD', 'Docker', 'Kubernetes', 'Microsoft Azure', 'Google Cloud', 'GitHub'],
+      title: 'Web & Application',
+      items: ['Angular 17–21', 'TypeScript', 'JavaScript', 'React', 'NgRx', 'Python', 'HTML5', 'SCSS', 'Tailwind CSS', 'Bootstrap', 'REST APIs', 'Figma'],
     },
     {
-      title: 'Quality & AI',
-      items: ['Jest', 'Automated & Manual Testing', 'Agile', 'Generative AI', 'LLMs & RAG', 'Agents & MCP'],
+      title: 'Security & Quality',
+      items: ['Checkmarx (SAST/SCA)', 'Trivy', 'OWASP & AppSec', 'Client-side encryption', 'Jest', 'SIT/UAT coordination'],
+    },
+    {
+      title: 'CI/CD & Cloud',
+      items: ['Azure DevOps', 'GitHub Actions', 'Git', 'Docker', 'Kubernetes', 'Terraform', 'Prometheus', 'Grafana', 'Google Cloud', 'Microsoft Azure'],
     },
   ];
 
@@ -33,12 +37,12 @@ export class About {
       company: 'Equity Bank Holdings Limited',
       period: 'May 2023 – Present',
       points: [
-        'Build customer-facing and backoffice features for core branch systems supporting all subsidiaries.',
-        'Integrate with backend APIs, debug integrations and resolve production issues quickly.',
-        'Helped cut security vulnerabilities across branch services by about 80%, guiding junior developers through fixes.',
-        'Built an in-branch auto-scan feature that automated document upload.',
-        'Contributed to the V1 to V2 platform migration and monorepo research for the platform’s direction.',
-        'Mentor junior developers and maintain stakeholder and technical documentation.',
+        'Represent Front-End engineering at pre-dev sign-offs, RFC solution and impact analysis, SIT, InfoSec and CAB reviews, translating trade-offs and technical risk for non-technical stakeholders.',
+        'Played a central role in cutting security scan findings by about 80%: upgraded Angular 17 to 21, encrypted client-side storage and coached junior developers on secure coding.',
+        'Designed and built an in-branch document web-capture (auto-scan) solution from an open-ended problem, from research and architecture to prototype, agile sprints and InfoSec readiness.',
+        'Contributed to the V1 to V2 platform migration, weighing reusability and backward-compatibility trade-offs, and to team-wide monorepo research.',
+        'Maintain Jest test suites enforced in Azure DevOps CI gates before builds and PR approval.',
+        'Mentor junior developers, align with backend developers on API design and production debugging, and maintain architecture documentation on the team wiki.',
       ],
     },
     {
@@ -46,7 +50,7 @@ export class About {
       company: 'Smart Applications Limited',
       period: 'Mar 2023 – May 2023',
       points: [
-        'Worked on CI/CD pipelines with Kubernetes and Docker.',
+        'Worked hands-on with CI/CD pipelines, Docker containerization and Kubernetes cluster operations.',
         'Supported Angular front-end feature development.',
       ],
     },
@@ -55,38 +59,35 @@ export class About {
       company: 'Equity Bank Holdings Limited',
       period: 'Jul 2021 – Sep 2021',
       points: [
-        'Researched face recognition and Azure Cognitive Services.',
-        'Built a prototype for digital-identity authentication with two-step verification.',
-        'Built a Human Resource Management web application with the HR department.',
+        'Researched face recognition and Azure Cognitive Services and built a digital-identity authentication and two-step verification prototype, later 3rd runner-up at Equity Hackathon 2022.',
+        'Gathered requirements and built a Human Resource Management web application with the HR department.',
       ],
     },
     {
       role: 'Software Development Intern',
       company: 'Intelligent Technologies',
       period: 'May 2018 – Sep 2018',
-      points: ['Collaborated on a cross-platform Hostel Management mobile app for university housing.'],
+      points: ['Collaborated on a cross-platform Hostel Management mobile app for university student housing.'],
     },
   ];
 
   education = [
-    { title: 'Master’s in Financial Engineering', detail: 'In progress' },
+    { title: 'MSc Financial Engineering', detail: 'WorldQuant University, in progress' },
     { title: 'BSc Computer Science', detail: 'University of Nairobi, 2017 – 2022' },
   ];
 
   certifications = [
-    'AI Engineer Core & Agentic Tracks (ongoing)',
-    'WorldQuant: Foundations of Financial Engineering',
-    'Generative AI: Advanced Techniques for IT',
-    'Generative AI for Business Transformation',
+    'Professional Scrum Master I (PSM I)',
+    'Professional Scrum Product Owner I (PSPO I)',
     'Google Cloud Architect: Cloud Design',
-    'Professional Scrum Product Owner (PSPO I)',
-    'Professional Scrum Master (PSM I)',
-    'Application Security for Developers and DevOps',
+    'Application Security for Developers & DevOps',
+    'AI Engineer Core & Agentic Tracks (ongoing)',
+    'Generative AI: Advanced Techniques for IT & Business Transformation',
     'Angular Deep Dive (Angular 18)',
-    'NgRx: The Complete Guide',
+    'NgRx & Mastering TypeScript',
     'Angular Testing: Unit & E2E',
-    'Mastering TypeScript',
     'React and TypeScript',
+    'WorldQuant: Foundations of Financial Engineering',
     'Huawei: Overview of AI',
   ];
 

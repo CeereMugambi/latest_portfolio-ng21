@@ -1,4 +1,5 @@
-import { Component, AfterViewInit, HostListener, OnDestroy, signal } from '@angular/core';
+import { Component, AfterViewInit, HostListener, OnDestroy, inject, signal } from '@angular/core';
+import { Theme } from '../../services/theme';
 
 @Component({
   selector: 'app-navbar',
@@ -6,6 +7,8 @@ import { Component, AfterViewInit, HostListener, OnDestroy, signal } from '@angu
   styleUrl: './navbar.scss',
 })
 export class Navbar implements AfterViewInit, OnDestroy {
+
+  theme = inject(Theme);
   open = signal(false);
   scrolled = signal(false);
   active = signal('home');
